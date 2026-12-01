@@ -20,6 +20,7 @@ I love designing **mechanics and game systems**: I turn ideas into something pla
 
 | Project | What it is |
 |---|---|
+| [game-systems](https://github.com/Tecmo035/game-systems) | Systems I designed and built for Broken Dice: a dev panel with balancing tools, elite enemy affixes and a boss fight, each with design notes |
 | [One More Check](https://gedikmemoli.itch.io/one-more-check) | A first-person puzzle game made in 41 hours at 41 PlayLab Game Jam (playable on itch.io) |
 | [portfolyo](https://github.com/Tecmo035/portfolyo) | Source of my portfolio website |
 
