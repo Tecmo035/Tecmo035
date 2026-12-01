@@ -6,16 +6,21 @@ I love designing **mechanics and game systems**: I turn ideas into something pla
 
 🌐 **Portfolio:** [muhammedemincoskun.com](https://muhammedemincoskun.com)
 
-## 🎮 What I'm working on
+## 🎮 How I make mechanics fun
 
-**Broken Dice:** a dark-fantasy isometric action-roguelite where your weapon (and your health) is a die that returns like a boomerang. A three-person Deep Jam '26 project. I program the game and design systems like the developer panel, elite enemies and boss attacks.
+- **Playable first.** I get an idea into a playable prototype as fast as I can. A one-week prototype answers "is this fun?" better than any document.
+- **Test, find the friction, change the rule.** When an enemy that blocks attacks with a shield kept frustrating players, I didn't just weaken it. I changed the rule: a blocked throw gets a second chance on its way back. The enemy stopped being a wall and started teaching players to use the mechanic smarter.
+- **Every enemy asks the player a question.** Fast enemies stop players from standing still and shooting at ease. Summoners ask "who do I take down first?" Enemies that explode on death test reflexes and attention.
+- **Tie the mechanic to a feeling.** An enemy that holds on to your weapon for two seconds makes you briefly helpless, and that moment keeps a dark game feeling heavy.
+- **Keep the player in the fight.** If players can hide behind walls, a fight gets dead moments. I add attacks that take that safe spot away.
+- **Fair over flashy.** In a game where you die and retry, simple and predictable controls make players blame their own mistakes, not the game, so they want to try again.
+- **Turn the theme into the verb.** At a 41-hour game jam with the theme "checking", checking became what the player does every second, not just part of the story.
 
 ## 🧩 Featured
 
 | Project | What it is |
 |---|---|
 | [One More Check](https://gedikmemoli.itch.io/one-more-check) | A first-person puzzle game made in 41 hours at 41 PlayLab Game Jam (playable on itch.io) |
-| [broken-dice-prototype](https://github.com/Tecmo035/broken-dice-prototype) | The first one-week playable prototype of Broken Dice |
 | [portfolyo](https://github.com/Tecmo035/portfolyo) | Source of my portfolio website |
 
 ## 🛠️ How I work
